@@ -63,11 +63,11 @@ HeartDiseaseProject/
 
 ## 🤖 Model
 
-| Property       | Detail                        |
-|----------------|-------------------------------|
-| Algorithm      | K-Nearest Neighbors (KNN)     |
-| Preprocessing  | StandardScaler + One-Hot Encoding |
-| Saved Files    | `KNN_heart.pkl`, `scaler.pkl`, `columns.pkl` |
+| Property      | Detail                                       |
+| ------------- | -------------------------------------------- |
+| Algorithm     | K-Nearest Neighbors (KNN)                    |
+| Preprocessing | StandardScaler + One-Hot Encoding            |
+| Saved Files   | `KNN_heart.pkl`, `scaler.pkl`, `columns.pkl` |
 
 The model was trained and evaluated in `HeartdiseaseFinal.ipynb`.
 
@@ -76,12 +76,14 @@ The model was trained and evaluated in `HeartdiseaseFinal.ipynb`.
 ## ⚙️ Installation
 
 1. **Clone the repository**
+
    ```bash
    git clone https://github.com/your-username/HeartDiseaseProject.git
    cd HeartDiseaseProject
    ```
 
 2. **Create a virtual environment (optional but recommended)**
+
    ```bash
    python -m venv venv
    source venv/bin/activate        # On Windows: venv\Scripts\activate
@@ -108,19 +110,19 @@ Then open your browser at `http://localhost:8501`
 
 ## 🧾 Input Parameters
 
-| Parameter               | Type       | Description                          |
-|------------------------|------------|--------------------------------------|
-| Age                    | Slider     | Patient age (18–100)                 |
-| Sex                    | Dropdown   | M / F                                |
-| Chest Pain Type        | Dropdown   | ATA, NAP, TA, ASY                    |
-| Resting Blood Pressure | Number     | In mm Hg (80–200)                    |
-| Cholesterol            | Number     | In mg/dL (100–600)                   |
-| Fasting Blood Sugar    | Dropdown   | > 120 mg/dL: 0 or 1                  |
-| Resting ECG            | Dropdown   | Normal, ST, LVH                      |
-| Max Heart Rate         | Slider     | 60–220 bpm                           |
-| Exercise-Induced Angina| Dropdown   | Y / N                                |
-| Oldpeak                | Slider     | ST Depression (0.0–6.0)              |
-| ST Slope               | Dropdown   | Up, Flat, Down                       |
+| Parameter               | Type     | Description             |
+| ----------------------- | -------- | ----------------------- |
+| Age                     | Slider   | Patient age (18–100)    |
+| Sex                     | Dropdown | M / F                   |
+| Chest Pain Type         | Dropdown | ATA, NAP, TA, ASY       |
+| Resting Blood Pressure  | Number   | In mm Hg (80–200)       |
+| Cholesterol             | Number   | In mg/dL (100–600)      |
+| Fasting Blood Sugar     | Dropdown | > 120 mg/dL: 0 or 1     |
+| Resting ECG             | Dropdown | Normal, ST, LVH         |
+| Max Heart Rate          | Slider   | 60–220 bpm              |
+| Exercise-Induced Angina | Dropdown | Y / N                   |
+| Oldpeak                 | Slider   | ST Depression (0.0–6.0) |
+| ST Slope                | Dropdown | Up, Flat, Down          |
 
 ---
 
@@ -137,6 +139,6 @@ Then open your browser at `http://localhost:8501`
 
 ## 👤 Author
 
-**Akarsh**
+**Shreyansh**
 
 Feel free to ⭐ star the repo if you found it helpful!
